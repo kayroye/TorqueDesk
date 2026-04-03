@@ -1,10 +1,57 @@
 # TorqueDesk: Modern Automotive Repair Management Software
 
-Built for a third-year software engineering course, TorqueDesk is a platform designed to take the headache out of automotive repairs for both the mechanic and the vehicle owner.
+Built for a third-year software engineering course, TorqueDesk is a platform designed to take the headache out of automotive repairs for both the mechanic and the vehicle owner. The project includes a backend server built from scratch with business logic connected to a SQLite database, alongside a Qt5 front end for the user experience.
 
 ## Authors
 
 Kalan Roye, Shane Edelstein, Sviatoslav Kolodii, Daimen Miller, Aaron Serro
+
+## Screenshots
+
+<details>
+<summary>Welcome Screen - Entry point to log in or sign up</summary>
+
+![Welcome Screen](images/welcome.jpg)
+
+The app’s landing screen prompts users to log in or create a new TorqueDesk account to continue.
+
+</details>
+
+<details>
+<summary>Signup Screen - Create a TorqueDesk account (including mechanic details)</summary>
+
+![Signup Screen](images/signup.jpg)
+
+Users register by entering personal/account details, and mechanics additionally provide shop name, hourly rate, and their specialties.
+
+</details>
+
+<details>
+<summary>Messages Screen - Mechanics and customers communicate about job work</summary>
+
+![Messages Screen](images/messages.jpg)
+
+Mechanics and customers can exchange messages related to appointments and job work order details.
+
+</details>
+
+<details>
+<summary>Search Screen - Customers find mechanics by specialty, rate, and rating</summary>
+
+![Search Screen](images/search.jpg)
+
+Customers can search for mechanics using filters like specialty, maximum hourly rate, and minimum rating, then select a mechanic from the results.
+
+</details>
+
+<details>
+<summary>Job Screen - Track repair progress, activity, and costs</summary>
+
+![Job Screen](images/job.jpg)
+
+The job view shows repair stage progress with an activity log, along with job details such as customer/vehicle information, cost breakdown, and controls to update stages and mark the job complete.
+
+</details>
 
 ## Environment Setup
 
